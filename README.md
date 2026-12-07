@@ -1,7 +1,6 @@
 # Hi, I'm Thiruaavinan 👋
 
 🎓 Student at Panimalar Engineering College (B.Tech IT, 2027)  
-📚 Foundation Student of IITM BS in Data Science  
 🤖 AI & Machine Learning Enthusiast  
 
 ---
